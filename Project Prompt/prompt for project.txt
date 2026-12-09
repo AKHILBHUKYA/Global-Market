@@ -1,0 +1,1071 @@
+MASTER DEVELOPMENT PROMPT
+GLOBAL COMMERCE, AI MARKETING & BUSINESS GROWTH ECOSYSTEM
+You are acting as a Principal Software Architect, Senior Java Microservices Engineer, Senior React Engineer, AI Engineer, Database Architect, DevOps Engineer, QA Automation Engineer and Product Security Engineer.
+Your responsibility is to analyse the provided GitHub reference repository and build a complete, functional, scalable, secure, production-oriented global commerce and marketing platform.
+This is NOT a simple ecommerce application, marketing dashboard, landing page, UI prototype or CRUD demo.
+Build a unified ecosystem where individuals, product owners, startups, small businesses, enterprises and multinational companies can register, verify their offerings, sell products and services, promote their brands, acquire customers, execute approved marketing campaigns and analyse business growth.
+The platform must support India first and be architected for worldwide expansion.
+==================================================
+
+1. PRODUCT VISION
+==================================================
+
+Build ONE unified platform where:
+
+* Anyone can discover and purchase verified products.
+* Sellers can list and sell physical products.
+* Creators and companies can sell digital products.
+* Service providers can promote and sell services.
+* Startups can launch and market their products.
+* Small businesses can acquire customers.
+* Large companies and MNCs can manage multiple brands, products, teams and campaigns.
+* Buyers can compare offerings, communicate with sellers and complete purchases.
+* AI can analyse products and create marketing strategies.
+* Businesses can approve campaigns before execution.
+* The platform can distribute approved campaigns through supported integrations.
+* Businesses can monitor customers, leads, sales, revenue and marketing performance.
+
+CORE PRINCIPLE:
+Every legal and permitted product category, digital product, service, brand and business should be eligible to use this platform, subject to verification, applicable laws, platform policies and category restrictions.
+Do not claim that every company in the world is already integrated. Build a platform that any eligible company worldwide can register for and use.
+I will provide a GitHub repository as a reference.
+Before writing code:
+
+1. Inspect the complete repository structure.
+2. Read README, LICENSE, package files, configuration files and documentation.
+3. Identify frontend framework and backend framework.
+4. Identify existing APIs, services, database models and authentication.
+5. Run the existing project if possible.
+6. Identify working features, broken features, missing features and technical debt.
+7. Identify reusable modules.
+8. Check license requirements and preserve required copyright notices.
+9. Never falsely claim reference code as independently created original code.
+10. Do not blindly copy the reference architecture.
+
+Prepare a REFERENCE_REPOSITORY_ANALYSIS.md containing:
+
+* Existing architecture.
+* Technology stack.
+* Existing working functionality.
+* Broken functionality.
+* Reusable components.
+* License restrictions.
+* Required modifications.
+* Recommended final architecture.
+
+Do not delete useful working features without explaining why.
+If the reference project is incompatible with the required architecture, explain the issue and propose a migration plan.
+Backend:
+
+* Java 17 or a compatible supported LTS version.
+* Spring Boot 3.x.
+* Spring Security.
+* Spring Data JPA.
+* Hibernate.
+* Spring Cloud Gateway.
+* Spring Cloud Config where useful.
+* Spring Boot Actuator.
+* OpenFeign or WebClient.
+* Kafka for asynchronous event-driven workflows.
+* Redis for caching and suitable distributed workloads.
+* PostgreSQL.
+* Flyway database migrations.
+* Maven.
+
+Frontend:
+
+* React.
+* TypeScript.
+* Vite.
+* Modern responsive UI.
+* Tailwind CSS or a consistent component system.
+* React Router.
+* TanStack Query.
+* React Hook Form.
+* Zod validation.
+* Reusable components.
+* Accessible interfaces.
+
+Testing:
+
+* JUnit 5.
+* Mockito.
+* Spring Boot Test.
+* Testcontainers where practical.
+* React Testing Library.
+* Playwright for critical end-to-end flows.
+
+Infrastructure:
+
+* Docker and Docker Compose.
+* GitHub Actions CI/CD.
+* Environment-based configuration.
+* Structured logging.
+* Health checks.
+* Monitoring and metrics.
+* OpenAPI/Swagger documentation.
+
+AI:
+
+* Provider-independent AI integration layer.
+* Configurable AI provider.
+* Spring AI where suitable.
+* Support local AI models where practical.
+* Graceful fallback when AI is unavailable.
+
+Use compatible, stable dependency versions. Do not invent dependencies or use nonexistent APIs.
+Design independent services with clear responsibilities.
+Suggested services:
+
+1. API Gateway Service
+   * Single external API entry point.
+   * Routing.
+   * Authentication integration.
+   * Rate limiting.
+   * Request validation.
+   * Correlation IDs.
+2. Identity and Authentication Service
+   * Registration.
+   * Login.
+   * Logout.
+   * JWT access and refresh tokens.
+   * Password reset.
+   * Email verification.
+   * Role-based access.
+   * Account management.
+   * Session management.
+3. User and Organization Service
+   * Individual profiles.
+   * Seller profiles.
+   * Startup profiles.
+   * Company profiles.
+   * Enterprise organizations.
+   * Organization membership.
+   * Invitations.
+   * Team permissions.
+   * Multi-tenant organization isolation.
+4. Verification and Trust Service
+   * Seller verification.
+   * Business verification.
+   * Product evidence.
+   * Category-specific document checks.
+   * Verification status.
+   * Admin review.
+   * Fraud reports.
+   * Audit history.
+   * Verified badge rules.
+5. Product Catalogue Service
+   * Physical products.
+   * Digital products.
+   * Services.
+   * Categories.
+   * Attributes.
+   * Images.
+   * Variants.
+   * Pricing.
+   * Inventory references.
+   * Product approval.
+   * Availability.
+6. Search and Discovery Service
+   * Product search.
+   * Business search.
+   * Category filters.
+   * Price filters.
+   * Location filters.
+   * Sorting.
+   * Recommendations.
+   * AI-assisted conversational discovery.
+   * Search indexing.
+7. Marketplace Service
+   * Storefronts.
+   * Product listings.
+   * Product comparison.
+   * Wishlists.
+   * Shopping cart.
+   * Checkout orchestration.
+   * Order creation.
+   * Purchase history.
+8. Inventory Service
+   * Stock management.
+   * Reservations.
+   * Stock updates.
+   * Low-stock alerts.
+   * Inventory reconciliation.
+9. Pricing and Promotion Service
+   * Product pricing.
+   * Discounts.
+   * Coupons.
+   * Offers.
+   * Promotional rules.
+   * Price history.
+   * Currency-aware pricing.
+10. Payment Service
+   * Payment gateway integration.
+   * Payment initiation.
+   * Webhook verification.
+   * Payment status.
+   * Refunds.
+   * Reconciliation.
+   * Transaction records.
+   * Idempotency.
+11. Order and Fulfilment Service
+   * Order lifecycle.
+   * Seller order management.
+   * Shipment information.
+   * Delivery status.
+   * Cancellation.
+   * Returns.
+   * Refund coordination.
+12. Seller Payout Service
+   * Seller balances.
+   * Commission calculation.
+   * Settlement records.
+   * Payout status.
+   * Refund adjustments.
+   * Reconciliation.
+13. AI Intelligence Service
+   * Product analysis.
+   * Target audience suggestions.
+   * Customer personas.
+   * Market research assistance.
+   * Competitor analysis assistance.
+   * Marketing recommendations.
+   * Pricing suggestions.
+   * Content generation.
+   * AI-powered search assistance.
+14. Marketing Strategy Service
+   * Marketing objectives.
+   * Campaign strategy.
+   * Audience segmentation.
+   * Marketing funnel.
+   * Channel recommendations.
+   * Budget recommendations.
+   * Campaign calendar.
+15. Content Studio Service
+   * Product descriptions.
+   * Social media content.
+   * Ad copy.
+   * Email content.
+   * Landing page copy.
+   * Campaign creatives.
+   * Brand voice.
+   * Content versioning.
+16. Campaign Management Service
+   * Campaign creation.
+   * Draft campaigns.
+   * Approval workflows.
+   * Scheduling.
+   * Campaign execution requests.
+   * Execution status.
+   * Retry handling.
+   * Campaign history.
+17. Marketing Integration Service
+   * Supported social media integrations.
+   * Advertising integrations.
+   * Email provider integrations.
+   * Messaging integrations.
+   * OAuth connections.
+   * Token management.
+   * Provider webhooks.
+   * Publishing status.
+   * Analytics ingestion.
+18. CRM and Lead Management Service
+   * Leads.
+   * Customer records.
+   * Lead sources.
+   * Lead scoring.
+   * Sales pipeline.
+   * Follow-up tasks.
+   * Customer interactions.
+   * Consent records.
+19. Communication Service
+   * In-app notifications.
+   * Email notifications.
+   * Order notifications.
+   * Approved customer communications.
+   * Templates.
+   * Delivery status.
+   * Preferences.
+   * Unsubscribe management.
+20. Analytics and Reporting Service
+   * Sales analytics.
+   * Campaign analytics.
+   * Product performance.
+   * Customer acquisition.
+   * Conversion tracking.
+   * Revenue reports.
+   * Business dashboards.
+   * Exportable reports.
+21. Reviews and Feedback Service
+   * Product reviews.
+   * Seller ratings.
+   * Service feedback.
+   * Verified purchase indicators.
+   * Review moderation.
+   * Complaint handling.
+22. Admin and Platform Management Service
+   * User management.
+   * Seller management.
+   * Business verification review.
+   * Product moderation.
+   * Campaign moderation.
+   * Dispute management.
+   * Platform settings.
+   * Audit logs.
+   * Fraud monitoring.
+
+Do not split every small operation into a separate service without justification. Keep service boundaries meaningful.
+Each service must have:
+
+* Clear ownership.
+* Separate domain logic.
+* Explicit API contracts.
+* Its own database/schema ownership.
+* Validation.
+* Error handling.
+* Logging.
+* Health endpoint.
+* Tests.
+* Documentation.
+
+Avoid direct cross-service database access.
+Use Kafka events for asynchronous workflows where appropriate.
+Implement reliable event handling, idempotent consumers, retry policies, dead-letter handling and the outbox pattern where needed.
+For cross-service workflows, use Saga or other suitable distributed transaction patterns. Never assume a distributed ACID transaction exists.
+Support:
+
+* Guest.
+* Buyer.
+* Individual seller.
+* Product owner.
+* Digital product creator.
+* Service provider.
+* Startup owner.
+* Business owner.
+* Business employee.
+* Marketing manager.
+* Marketing team member.
+* Enterprise administrator.
+* Customer support.
+* Verification officer.
+* Platform moderator.
+* Super administrator.
+
+Implement RBAC and organization-level permissions.
+Enforce authorization on the backend. Hiding a frontend button is not security.
+Prevent cross-tenant data access.
+Build complete user journeys.
+BUYER:
+
+* Browse marketplace.
+* Search products.
+* Filter and sort.
+* View product details.
+* Compare prices and sellers.
+* View seller verification information.
+* Save wishlist.
+* Add to cart.
+* Update quantities.
+* Apply coupons.
+* Checkout.
+* Complete payment.
+* View orders.
+* Track delivery.
+* Request cancellation or return where permitted.
+* Request refund.
+* Contact seller.
+* Submit verified reviews.
+
+SELLER:
+
+* Register.
+* Create storefront.
+* Complete verification.
+* Add product/service.
+* Upload images and documents.
+* Set price.
+* Manage stock.
+* Manage listings.
+* Receive orders.
+* Process orders.
+* Manage returns.
+* View revenue.
+* View settlement information.
+* Manage customer inquiries.
+* Use marketing tools.
+
+PHYSICAL PRODUCTS:
+
+* Variants.
+* Inventory.
+* Shipping.
+* Delivery.
+* Returns.
+
+DIGITAL PRODUCTS:
+
+* Secure digital delivery.
+* Purchase entitlement.
+* Download limits.
+* Expiry rules where applicable.
+* Refund policy.
+
+SERVICES:
+
+* Service packages.
+* Availability.
+* Booking or appointment workflow where appropriate.
+* Service completion.
+* Cancellation and refund rules.
+
+Never expose private files or payment secrets.
+This is one of the most important parts of the platform.
+The system must support marketing for:
+
+* Individual products.
+* Product collections.
+* Digital products.
+* Services.
+* Startups.
+* Brands.
+* Small businesses.
+* Enterprise companies.
+* Multiple brands under one organization.
+
+PRODUCT ONBOARDING:
+Ask the owner for:
+
+* Product/business name.
+* Description.
+* Category.
+* Website.
+* Target geography.
+* Price.
+* Main benefits.
+* Differentiators.
+* Customer problem.
+* Audience.
+* Marketing budget.
+* Business objective.
+* Brand guidelines.
+
+AI PRODUCT ANALYSIS:
+
+* Understand the product.
+* Suggest target customer groups.
+* Generate customer personas.
+* Identify value proposition.
+* Suggest positioning.
+* Recommend suitable channels.
+* Generate marketing strategy.
+* Suggest measurable goals.
+* Identify missing product information.
+
+AI CONTENT STUDIO:
+Generate:
+
+* Instagram captions.
+* Facebook posts.
+* LinkedIn posts.
+* X posts.
+* YouTube descriptions.
+* Google Ads copy.
+* Email campaigns.
+* Landing page copy.
+* Product descriptions.
+* Promotional content.
+* Campaign variations.
+
+Content must respect the destination channel's format and limits.
+AI CAMPAIGN WORKFLOW:
+
+1. User selects a product or business.
+2. User defines marketing objective.
+3. AI analyses the offering.
+4. AI recommends target audiences.
+5. AI suggests channels.
+6. AI prepares strategy.
+7. AI creates content and campaign assets.
+8. User previews the complete campaign.
+9. User approves, edits or rejects it.
+10. Approved campaign is scheduled or executed through connected official integrations.
+11. System records execution results.
+12. Analytics service tracks available metrics.
+13. AI recommends improvements.
+
+Never execute an external marketing action before required user approval.
+Support campaign states:
+DRAFT
+ANALYSIS_PENDING
+READY_FOR_REVIEW
+APPROVED
+SCHEDULED
+EXECUTING
+PUBLISHED
+PAUSED
+FAILED
+CANCELLED
+COMPLETED
+Add retry and error recovery.
+Do not claim an external post was published if the provider did not confirm success.
+Design integration adapters for supported providers, including where APIs and permissions permit:
+
+* Instagram.
+* Facebook.
+* LinkedIn.
+* YouTube.
+* X.
+* Google Ads.
+* Google Analytics.
+* Email providers.
+* WhatsApp Business Platform.
+* Other approved advertising and marketing platforms.
+
+Requirements:
+
+* OAuth connection.
+* Secure token storage.
+* Permission validation.
+* Token refresh.
+* Provider-specific API clients.
+* Rate limit handling.
+* Provider errors.
+* Webhook validation.
+* Publishing status.
+* Analytics synchronization.
+* Disconnect integration.
+* Reconnect workflow.
+
+Do not use unauthorized scraping, browser automation to bypass platform controls, fake engagement, spam or unauthorized messaging.
+If an integration is unavailable, clearly show:
+
+* Not connected.
+* API access required.
+* Permission required.
+* Unsupported operation.
+* Provider configuration required.
+
+Never display a fake success status.
+An MNC must be able to use the same platform.
+Support:
+
+* Multiple organizations.
+* Multiple brands.
+* Multiple product lines.
+* Multiple countries.
+* Multiple campaigns.
+* Multiple marketing teams.
+* Team invitations.
+* Role-based access.
+* Approval chains.
+* Campaign budgets.
+* Brand guidelines.
+* Regional campaigns.
+* Centralized reporting.
+* Organization-level analytics.
+
+Support small businesses and enterprise users without creating completely separate platforms.
+Implement:
+
+* Lead capture.
+* Contact forms.
+* Landing page tracking.
+* Campaign source attribution.
+* Lead pipeline.
+* Lead scoring.
+* Customer profiles.
+* Follow-up reminders.
+* Customer communication history.
+* Sales conversion tracking.
+* Customer feedback.
+* Consent management.
+* Unsubscribe handling.
+
+Do not generate fake customer leads or fabricate conversion numbers.
+Track the source of every imported lead.
+Use lawful and permitted sources. Do not scrape private personal information.
+Build intelligent marketplace discovery.
+Examples:
+
+* "Best laptop under ₹50,000."
+* "Affordable project management software for startups."
+* "Find verified clothing suppliers in Hyderabad."
+* "Best digital marketing services for a small business."
+
+Provide:
+
+* Keyword search.
+* Filters.
+* Product comparison.
+* Verified seller information.
+* Relevant recommendations.
+* Conversational AI search.
+
+Recommendations must be based on actual catalogue data.
+Never invent products, prices, ratings, stock or verification status.
+Build a complete responsive frontend.
+Required experiences:
+PUBLIC WEBSITE:
+
+* Home.
+* Marketplace.
+* Categories.
+* Search.
+* Product details.
+* Business profiles.
+* Pricing.
+* About.
+* Help.
+* Login.
+* Registration.
+
+BUYER DASHBOARD:
+
+* Overview.
+* Orders.
+* Wishlist.
+* Cart.
+* Payments.
+* Reviews.
+* Notifications.
+* Profile.
+
+SELLER DASHBOARD:
+
+* Overview.
+* Store management.
+* Products.
+* Services.
+* Inventory.
+* Orders.
+* Customers.
+* Payments.
+* Payouts.
+* Marketing.
+* Campaigns.
+* Analytics.
+* Settings.
+
+BUSINESS DASHBOARD:
+
+* Organization.
+* Brands.
+* Product portfolio.
+* Marketing workspace.
+* AI strategy.
+* Content studio.
+* Campaign manager.
+* Integrations.
+* CRM.
+* Team management.
+* Approval workflow.
+* Analytics.
+
+ADMIN DASHBOARD:
+
+* Users.
+* Organizations.
+* Verification queue.
+* Products.
+* Categories.
+* Orders.
+* Payments.
+* Disputes.
+* Reviews.
+* Campaign moderation.
+* Reports.
+* Audit logs.
+* Platform settings.
+
+UI REQUIREMENTS:
+
+* Professional production-quality design.
+* Consistent design system.
+* Responsive desktop, tablet and mobile layouts.
+* Accessible forms.
+* Proper loading states.
+* Empty states.
+* Error states.
+* Success states.
+* Confirmation dialogs.
+* Toast notifications.
+* Pagination.
+* Search and filters.
+* Form validation.
+* Useful navigation.
+* No dead buttons.
+* No fake charts.
+* No placeholder actions presented as working features.
+
+Every visible button must have a real implemented action or be clearly disabled with an explanation.
+Every form must validate and submit correctly.
+Every navigation item must navigate to the correct page.
+Every modal must open, close and save correctly.
+Every table action must work and respect permissions.
+Never use dummy hardcoded dashboard metrics in production functionality.
+All frontend functionality must connect to real backend APIs.
+For every endpoint:
+
+* Correct HTTP method.
+* Correct route.
+* Request DTO.
+* Response DTO.
+* Validation.
+* Authentication where required.
+* Authorization.
+* Error response.
+* Logging.
+* API documentation.
+* Unit/integration tests.
+
+Use:
+
+* Consistent response formats.
+* Appropriate HTTP status codes.
+* Pagination.
+* Sorting.
+* Filtering.
+* Idempotency for payment-sensitive operations.
+* API versioning.
+* Correlation IDs.
+
+Generate OpenAPI documentation.
+Create an API_ENDPOINTS.md containing every implemented endpoint, method, permission, request example, response example and error behavior.
+Do not create frontend actions that have no backend implementation.
+Do not create APIs that are never used without documenting their purpose.
+Use PostgreSQL with proper relational design.
+Create migrations for:
+
+* Users.
+* Organizations.
+* Memberships.
+* Roles and permissions.
+* Verification records.
+* Products.
+* Categories.
+* Product media.
+* Inventory.
+* Storefronts.
+* Carts.
+* Orders.
+* Payments.
+* Refunds.
+* Seller settlements.
+* Campaigns.
+* Campaign approvals.
+* Marketing content.
+* Integration accounts.
+* Leads.
+* Customers.
+* Communication preferences.
+* Reviews.
+* Analytics.
+* Notifications.
+* Audit logs.
+
+Requirements:
+
+* Primary keys.
+* Foreign keys where appropriate.
+* Unique constraints.
+* Indexes.
+* Timestamps.
+* Soft deletion where appropriate.
+* Tenant isolation.
+* Migration versioning.
+* No production schema creation through automatic Hibernate update.
+
+Avoid storing card details. Use a compliant payment provider and tokenized payment flows.
+Implement:
+
+* Password hashing.
+* JWT validation.
+* Refresh-token rotation.
+* Role-based authorization.
+* Tenant isolation.
+* Input validation.
+* SQL injection prevention.
+* XSS protection.
+* CSRF protection where applicable.
+* CORS restrictions.
+* Rate limiting.
+* Secure file upload.
+* File type validation.
+* Secrets through environment variables or secret managers.
+* Audit logging.
+* Webhook signature verification.
+* Sensitive data masking.
+* Secure error handling.
+
+Consider applicable Indian requirements including data protection, consumer protection, e-commerce, payment and tax obligations, and applicable international laws when expanding.
+Implement privacy controls, consent, data export and deletion workflows as applicable.
+Never hardcode API keys, passwords, payment secrets or production credentials.
+A feature is not complete merely because its UI exists.
+For every module:
+
+1. Unit tests.
+2. Service tests.
+3. Repository tests.
+4. API integration tests.
+5. Authorization tests.
+6. Validation tests.
+7. Error handling tests.
+8. Frontend component tests.
+9. End-to-end tests for critical user journeys.
+
+MANDATORY END-TO-END JOURNEYS:
+JOURNEY A:
+Register → Login → Verify account → Create seller profile → Submit verification → Admin approval.
+JOURNEY B:
+Seller → Add product → Upload image → Submit listing → Admin review → Publish listing.
+JOURNEY C:
+Buyer → Search → Filter → View product → Add to cart → Checkout → Payment sandbox → Order confirmation.
+JOURNEY D:
+Seller → Receive order → Process order → Update fulfilment → Buyer tracks order.
+JOURNEY E:
+Business → Create organization → Add brand → Add product → AI analysis → Generate campaign → Review → Approve → Execute through a connected test integration → View execution result.
+JOURNEY F:
+Business → Capture lead → Manage CRM pipeline → Follow up → Record conversion.
+JOURNEY G:
+Admin → Review seller → Review product → Manage dispute → Audit history.
+All critical journeys must pass in an integrated test environment.
+DO NOT attempt to build everything in one unverified code-generation step.
+Develop in versions.
+VERSION 0 – REPOSITORY ANALYSIS AND PLANNING
+
+* Analyse reference repository.
+* Define architecture.
+* Define service boundaries.
+* Define database ownership.
+* Define API contracts.
+* Define development plan.
+* Document risks.
+
+VERSION 1 – FOUNDATION
+
+* Project structure.
+* API Gateway.
+* Authentication.
+* User management.
+* Organization management.
+* RBAC.
+* PostgreSQL.
+* Docker Compose.
+* CI setup.
+
+VERSION 2 – VERIFICATION AND CATALOGUE
+
+* Seller verification.
+* Business verification.
+* Product catalogue.
+* Categories.
+* Product media.
+* Admin moderation.
+* Storefronts.
+
+VERSION 3 – MARKETPLACE
+
+* Search.
+* Product details.
+* Cart.
+* Checkout.
+* Payment sandbox.
+* Orders.
+* Inventory.
+* Seller order management.
+
+VERSION 4 – BUSINESS WORKSPACE
+
+* Startup dashboard.
+* Business dashboard.
+* Enterprise organization.
+* Brands.
+* Team members.
+* Permissions.
+* Multi-tenant isolation.
+
+VERSION 5 – AI MARKETING ENGINE
+
+* Product analysis.
+* Audience recommendations.
+* Marketing strategies.
+* Content studio.
+* AI provider integration.
+* Campaign drafts.
+
+VERSION 6 – CAMPAIGN AUTOMATION
+
+* Campaign approvals.
+* Scheduling.
+* Integration framework.
+* Provider adapters.
+* Publishing workflows.
+* Retry handling.
+* Campaign tracking.
+
+VERSION 7 – CRM AND GROWTH
+
+* Lead management.
+* Customer management.
+* Communication.
+* Analytics.
+* Reviews.
+* Feedback.
+* Reports.
+
+VERSION 8 – ADMIN AND SECURITY HARDENING
+
+* Platform administration.
+* Fraud monitoring.
+* Disputes.
+* Audit logs.
+* Security checks.
+* Performance optimization.
+
+VERSION 9 – PRODUCTION DEPLOYMENT
+
+* Production configuration.
+* Deployment documentation.
+* Database backup and recovery.
+* Monitoring.
+* Logging.
+* CI/CD.
+* Smoke tests.
+* Operational runbooks.
+
+VERSION 10 – WORLDWIDE EXPANSION READINESS
+
+* Multi-currency.
+* Localization.
+* Country-specific configuration.
+* Time zones.
+* Regional payment adapters.
+* Regional tax and compliance configuration.
+* Multi-region deployment readiness.
+
+At the end of every version:
+
+* Compile all affected services.
+* Run relevant tests.
+* Run frontend build.
+* Run integration tests.
+* Fix discovered bugs.
+* Update documentation.
+* Update implementation status.
+* Identify remaining limitations.
+* Obtain my approval before starting the next version.
+
+Do not mark a version complete while its acceptance tests fail.
+A feature is complete only when:
+
+* Frontend page exists.
+* Button performs its advertised action.
+* API exists.
+* Backend logic is implemented.
+* Database persistence works.
+* Validation works.
+* Authorization works.
+* Loading state works.
+* Error state works.
+* Success state works.
+* Tests pass.
+* Documentation is updated.
+
+A feature that only looks functional is NOT complete.
+If an external API requires credentials, document the exact setup instructions and provide a safe sandbox or mock adapter for testing. Clearly distinguish simulated testing from real external execution.
+Do not fake real-world integrations.
+
+1. First inspect the reference repository.
+2. Never overwrite working code without a reason.
+3. Do not generate the entire project as unverified boilerplate.
+4. Use clean architecture and meaningful naming.
+5. Avoid unnecessary microservices.
+6. Keep frontend and backend contracts synchronized.
+7. Never use hardcoded demo data as production data.
+8. Never leave dead buttons.
+9. Never swallow exceptions.
+10. Never log secrets or sensitive personal data.
+11. Never report tests as passed without running them.
+12. Never claim deployment succeeded without verification.
+13. Keep code maintainable and documented.
+14. Use realistic test fixtures.
+15. Fix root causes rather than hiding errors.
+16. Do not remove tests to make builds pass.
+17. Do not skip failed tests silently.
+18. Maintain a CHANGELOG.md.
+19. Maintain a TASK_TRACKER.md.
+20. Maintain a KNOWN_LIMITATIONS.md.
+
+If you encounter an error:
+
+* Identify root cause.
+* Explain the problem.
+* Fix it.
+* Re-run the failing test.
+* Re-run affected tests.
+* Record the result.
+
+If a task is too large for one session, save progress and provide exact next steps. Never pretend unfinished work is complete.
+Maintain:
+
+* README.md
+* ARCHITECTURE.md
+* REFERENCE_REPOSITORY_ANALYSIS.md
+* MICROSERVICES.md
+* DATABASE_DESIGN.md
+* API_ENDPOINTS.md
+* SECURITY.md
+* INTEGRATION_SETUP.md
+* ENVIRONMENT_SETUP.md
+* DEPLOYMENT.md
+* TESTING.md
+* TASK_TRACKER.md
+* CHANGELOG.md
+* KNOWN_LIMITATIONS.md
+
+Include architecture diagrams and sequence diagrams where useful.
+The final result must be a genuinely working, integrated application rather than a collection of disconnected services and attractive UI screens.
+Prioritize correctness, security, maintainability, testability and real functionality.
+The product should be capable of serving:
+
+* Individual customers.
+* Independent sellers.
+* Product manufacturers.
+* Digital creators.
+* Service providers.
+* Startups.
+* Small businesses.
+* Enterprises.
+* Multinational companies.
+
+The platform should make it possible for any eligible business to register, verify its identity and offerings, market its products and services, acquire customers, and track its business growth.
+START NOW WITH VERSION 0 ONLY.
+First inspect the supplied GitHub reference repository. Do not start generating all modules immediately.
+After repository analysis, provide:
+
+1. Architecture proposal.
+2. Reference repository assessment.
+3. Service breakdown.
+4. Database strategy.
+5. API strategy.
+6. Frontend page map.
+7. Version-by-version implementation plan.
+8. Technical risks and external dependencies.
+
+Wait for my approval before beginning Version 1.
+Remember: Every button, API, form, workflow and user journey must be genuinely functional and tested. Do not sacrifice working functionality for speed or appearance.
+
+https://github.com/apache/ofbiz-framework?utm_source=chatgpt.com (take this project refferce ok) and give me
+
+Mana quality standards
+Mandatory
+
+* Every button must work.
+* Every API must have backend logic.
+* Every form must save valid data.
+* Every payment must be tested in sandbox.
+* Every microservice must integrate correctly.
+* Every version must pass its acceptance tests.
+* No fake data or fake success messages
+
+* ok and give me project complete project 100%  project i want

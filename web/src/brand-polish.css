@@ -1,0 +1,58 @@
+/* Final header and hero action polish for the Global Marketing landing page. */
+header{gap:clamp(20px,4vw,58px);padding-left:clamp(18px,5vw,76px);padding-right:clamp(18px,5vw,76px);background:rgba(250,249,246,.96);backdrop-filter:blur(16px)}
+.brand{gap:12px;font-size:12px;letter-spacing:1.9px;white-space:nowrap}
+.globe-mark:not(.globe-mark-small){width:42px;height:42px;border-width:1px;background:radial-gradient(ellipse at 48% 44%,#88a383 0 8%,transparent 9%),linear-gradient(110deg,transparent 37%,#385b49 38% 40%,transparent 41% 59%,#385b49 60% 62%,transparent 63%),linear-gradient(#faf8ef,#cbd8c8);box-shadow:inset 0 0 0 4px rgba(251,250,247,.72),0 4px 12px #304e3f20;animation:globe-breathe 5s ease-in-out infinite}
+nav{height:42px;padding:4px;gap:2px;border:1px solid #e7e4dd;border-radius:999px;background:#f4f2ed;box-shadow:inset 0 1px 2px #31291a0a}
+nav button{height:34px;padding:0 16px;border:0;border-radius:999px;color:#646960;font-size:11px;transition:background .25s,color .25s,box-shadow .25s,transform .25s}
+nav button:hover{color:#253b30;background:#e8e8df;transform:translateY(-1px)}
+nav button.active{color:#fff;background:#263e32;border:0;box-shadow:0 4px 12px #263e3230}
+nav b{color:#e4c98d}
+.signin-link,.outline{min-width:105px;min-height:42px;padding:0 20px;border:1px solid #1e211f;border-radius:999px;background:#191b1a;color:#fff;font-size:10px;font-weight:600;letter-spacing:.5px;box-shadow:0 8px 20px #181b1918;transition:transform .24s,box-shadow .24s,background .24s}
+.signin-link:hover,.outline:hover{background:#355344;color:white;transform:translateY(-2px);box-shadow:0 12px 25px #243e3230}
+.hero-actions{width:100%;justify-content:center;gap:13px;margin-top:8px}
+.hero-actions .button-link{justify-content:center;min-width:222px;min-height:54px;margin-top:0;padding:0 25px;border:1px solid #263e32;border-radius:16px;background:#263e32;color:#fff8f1;box-shadow:0 10px 24px #24362922;font-size:11px;font-weight:650;letter-spacing:.3px;transition:transform .28s,box-shadow .28s,background .28s}
+.hero-actions .button-link:hover{transform:translateY(-3px);background:#395746;box-shadow:0 16px 32px #24362930}
+.hero-copy .demo-button{min-width:156px;min-height:54px;margin-top:0;padding:0 25px;border:1px solid #263e32;border-radius:16px;background:#fbfaf5;color:#263e32!important;-webkit-text-fill-color:#263e32;font-size:11px;font-weight:750;letter-spacing:2px;box-shadow:0 8px 18px #24362916;animation:demo-glow 3s ease-in-out infinite}
+.hero-copy .demo-button:hover{background:#e9ede4;box-shadow:0 14px 30px #1f392d24}
+.hero-copy .demo-button:focus-visible,.hero-actions .button-link:focus-visible,nav button:focus-visible,.signin-link:focus-visible{outline:3px solid #c08b4f;outline-offset:3px}
+@keyframes demo-glow{0%,100%{box-shadow:0 8px 18px #24362916}50%{box-shadow:0 10px 28px #bd774d52}}
+@keyframes globe-breathe{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+@media(prefers-reduced-motion:reduce){.globe-mark:not(.globe-mark-small),.hero-copy .demo-button{animation:none!important}*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
+@media(max-width:760px){header{gap:10px;padding:0 12px}.brand{font-size:9px;letter-spacing:.7px;gap:7px}.globe-mark:not(.globe-mark-small){width:31px;height:31px}nav{gap:0;padding:3px;height:36px}nav button{height:28px;padding:0 8px;font-size:9px}.signin-link,.outline{min-width:0;min-height:36px;padding:0 12px;font-size:9px}}
+@media(max-width:650px){.hero-actions{gap:9px}.hero-actions .button-link{min-width:0;min-height:46px;margin-top:0;padding:0 16px;font-size:10px}.hero-copy .demo-button{min-width:104px;min-height:46px}}
+@media(max-width:420px){.brand{font-size:7px;letter-spacing:.2px}.brand .globe-mark{width:27px;height:27px}nav button{padding:0 5px;font-size:8px}.signin-link,.outline{padding:0 8px;font-size:8px}.hero-actions{gap:8px}.hero-actions .button-link{min-width:0;min-height:46px;padding:0 13px;border-radius:13px;font-size:9px}.hero-copy .demo-button{min-width:96px;min-height:46px}}
+
+/* Final explicit alignment pass: keep every header label and hero CTA centered. */
+header{display:flex;align-items:center;justify-content:space-between;gap:clamp(12px,2.5vw,32px);box-sizing:border-box}
+header nav{display:flex;align-items:center;justify-content:center;flex:0 1 auto;min-width:0;box-sizing:border-box}
+header nav button{display:inline-flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important;height:36px!important;min-width:62px;padding:0 13px!important;margin:0!important;border:0!important;border-radius:999px!important;text-align:center!important;white-space:nowrap!important;line-height:1!important;font-size:12px!important;font-weight:550!important;position:relative!important;transform:none}
+header nav button.active{background:#263e32!important;color:#fff!important;box-shadow:0 4px 12px #263e3230!important}
+header nav button::before,header nav button::after{content:none!important;display:none!important}
+header nav button b{margin-left:4px}
+header .account{display:flex;align-items:center;justify-content:flex-end;flex:0 0 auto}
+.hero-copy .hero-actions .button-link,.hero-copy .hero-actions .demo-button{display:inline-flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important;text-align:center!important;vertical-align:middle!important;line-height:1!important;margin:0!important;white-space:nowrap!important;flex:0 0 auto}
+.hero-copy .hero-actions .button-link{min-width:230px;min-height:56px;padding:0 24px!important}
+.hero-copy .hero-actions .demo-button{min-width:150px;min-height:56px;padding:0 22px!important}
+.hero-copy .hero-actions .button-label{display:block!important;width:100%;text-align:center!important;line-height:1!important}
+@media(max-width:760px){header{gap:8px!important}header nav button{min-width:54px;padding:0 9px!important;font-size:10px!important}}
+@media(max-width:650px){.hero-copy .hero-actions .button-link{min-width:0;min-height:48px;padding:0 14px!important}.hero-copy .hero-actions .demo-button{min-width:104px;min-height:48px;padding:0 14px!important}}
+@media(max-width:420px){header{gap:4px!important;padding-left:8px!important;padding-right:8px!important}.brand{gap:5px!important;font-size:7px!important;letter-spacing:0!important}header nav button{min-width:0;padding:0 5px!important;font-size:8px!important}.hero-copy .hero-actions .button-link{padding:0 10px!important;font-size:9px!important}.hero-copy .hero-actions .demo-button{min-width:90px;padding:0 10px!important}}
+
+/* User-requested finishing pass: roomier navigation, cinematic globe mark, refined account action. */
+header nav{height:48px!important;padding:4px 8px!important;gap:10px!important;border:1px solid #e8e5dc!important;background:rgba(247,245,239,.86)!important;box-shadow:0 8px 24px #2436290a,inset 0 1px 2px #31291a08!important}
+header nav button{height:38px!important;min-width:72px!important;padding:0 15px!important;font-size:12px!important;font-weight:600!important;color:#536056!important}
+header nav button.active{color:#f8f7f0!important;background:#294638!important;box-shadow:0 5px 14px #29463828!important}
+header nav button:hover:not(.active){background:#e9ece4!important;color:#203a2e!important}
+.brand{gap:14px!important;font-family:Georgia,'Times New Roman',serif!important;font-size:15px!important;font-weight:700!important;letter-spacing:2.3px!important;color:#203a2e!important}
+.brand>span:last-child{background:linear-gradient(100deg,#182f25,#476b50 48%,#233e30);background-clip:text;-webkit-background-clip:text;color:transparent}
+.globe-mark:not(.globe-mark-small){position:relative!important;isolation:isolate;width:48px!important;height:48px!important;flex:0 0 48px;border:1px solid #819784!important;border-radius:50%!important;background:radial-gradient(circle at 32% 25%,#ffffffd9 0 4%,#dce8d8 13%,#94b09a 48%,#456953 72%,#193c2c 100%)!important;box-shadow:inset -7px -8px 14px #183c2c55,inset 4px 4px 10px #ffffffa8,0 4px 13px #23432d24!important;animation:globe-float 6s ease-in-out infinite!important}
+.globe-mark:not(.globe-mark-small)::before{content:''!important;position:absolute!important;inset:5px 12px!important;border:1px solid #315942!important;border-radius:50%!important;background:linear-gradient(90deg,transparent 44%,#3159429c 48% 51%,transparent 55%)!important;opacity:.82!important}
+.globe-mark:not(.globe-mark-small)::after{content:''!important;position:absolute!important;left:5px!important;right:5px!important;top:17px!important;height:11px!important;border-top:1px solid #315942!important;border-bottom:1px solid #315942!important;border-radius:50%!important;background:transparent!important;opacity:.8!important}
+.signin-link{min-width:116px!important;min-height:44px!important;border:1px solid #cbd5c7!important;background:linear-gradient(145deg,#fffefa,#e8ede4)!important;color:#243d30!important;font-size:11px!important;font-weight:700!important;letter-spacing:.45px!important;box-shadow:0 7px 18px #263e3217,inset 0 1px #fff!important}
+.signin-link:hover{background:#294638!important;color:#fff!important;border-color:#294638!important}
+.hero-copy .demo-button{animation:demo-attention 2.8s ease-in-out infinite!important}
+@keyframes globe-float{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-2px) rotate(3deg)}}
+@keyframes demo-attention{0%,100%{transform:translateY(0);box-shadow:0 8px 18px #24362916;border-color:#263e32}50%{transform:translateY(-3px);box-shadow:0 12px 26px #bd774d42;border-color:#a9784d}}
+@media(max-width:760px){header nav{gap:4px!important;padding:3px 5px!important}header nav button{min-width:58px!important;padding:0 9px!important;font-size:10px!important}.brand{font-size:11px!important;letter-spacing:1.3px!important}.globe-mark:not(.globe-mark-small){width:38px!important;height:38px!important;flex-basis:38px}}
+@media(max-width:420px){header nav{gap:1px!important}header nav button{min-width:0!important;padding:0 5px!important;font-size:8px!important}.brand{gap:5px!important;font-size:8px!important;letter-spacing:0!important}.globe-mark:not(.globe-mark-small){width:29px!important;height:29px!important;flex-basis:29px}.signin-link{min-width:0!important;min-height:34px!important;padding:0 8px!important;font-size:8px!important}}
+@media(prefers-reduced-motion:reduce){.globe-mark:not(.globe-mark-small),.hero-copy .demo-button{animation:none!important}}
